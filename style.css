@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+:root{
+    --text-color: #342b0c;
+    --bg-color: #fefae4;
+    --inner-bg-color: #ede8d5;
+    --btn-color:#f3c30e;
+}
+
+body{
+    background: var(--bg-color);
+}
+
+/* Basic styling */
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+    object-fit: cover;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    
+}
+.container{
+    max-width: 85%;
+    margin: auto;
+   
+}
+.section{
+    padding-block: 3rem;
+}
+/* Navbar Section */
+.navbar{
+    justify-content: space-between;
+    height: 13vh;
+
+}
+.navlist{
+    gap:3rem;
+}
+
+.link{
+    color: var(--text-color);
+    font-size: .98rem;
+}
+
+.logo{
+    font-size: 1.4rem;
+    color: var(--text-color);
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.fa-ice-cream{
+    font-size: 1.8rem;
+}
+.nav-icons{
+    justify-content: center;
+    gap: 1.5rem;
+}
+.icon{
+    background: var(--btn-color);
+    color: var(--text-color);
+    font-size: 1.2rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+   line-height: 40px;
+   border: .15rem solid var(--text-color);
+}
+.icon:hover{
+    background: transparent;
+    transition: .3s;
+}
+
+/* Hero Section */
+.hero{
+    min-height: 120vh;
+    background-image: url("img/almonds.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 57%;
+    padding-top: 4rem;
+    position: relative;
+}
+
+.inner-hero{
+    background: var(--inner-bg-color);
+    width: 100%;
+    border-radius: 3rem;
+    justify-content: center;
+    padding: 3rem 7rem;
+    position: relative;
+    isolation: isolate;
+}
+
+h1{
+    font-size: 8vw;
+    letter-spacing: 1rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+    font-family: "Bebas Neue", serif;
+}
+
+.hero-center-image{
+    position: absolute;
+    left: 46%;
+    transform: translateX(-50%) ;
+    top:25%;
+    width: 30vw;
+    rotate: 28deg;
+    z-index: 2;
+}
+
+.hero-right-image,
+.hero-left-image{
+    position: absolute;
+    width: 15vw;
+    
+    top:0;
+   
+}
+.hero-right-image{
+   right: 0;
+    z-index: -4;
+}
+
+.hero-left-image{
+    left: 0;
+    width: 20vw;
+    
+}
+
+h2{
+    font-size: 3vw;
+    text-transform: uppercase;
+    color: var(--text-color);
+    font-family: "Bebas Neue", serif;
+   
+}
+
+.card-container{
+    gap: 4rem;
+    height: 80vh;
+    align-items: flex-end;
+    
+}
+
+.card{
+    flex: 1;
+    background: var(--inner-bg-color);
+    padding: 12rem 2.5rem 2rem 2.5rem;
+    border-radius: 2rem;
+    position: relative;
+}
+
+.card-image{
+    width: 25rem;
+    position: absolute;
+   bottom: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.card .content{
+    justify-content: space-between;
+}
+
+.card .content p{
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+span{
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.dark-para{
+    color: var(--text-color);
+    font-size: .9rem;
+    padding: 1rem 0 2rem 0;
+}
+
+.Product {
+    background: var(--text-color);
+    text-align: center;
+    color: var(--bg-color);
+    padding-block: 8rem;
+    border-radius: 1.5rem;
+    position: relative;
+}
+
+.Product p,
+.Product h2{
+    color: var(--bg-color);
+}
+
+.Product p{
+    font-size: 1.1rem;
+    margin: 1rem 0 2rem 0;
+}
+
+.btn{
+    background: var(--btn-color);
+    padding: 1rem 2.5rem;
+    color: var(--text-color);
+    font-size: 1.1rem ;
+    border: .1rem solid var(--btn-color);
+    border-radius: 100vw;
+}
+
+.light-para{
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--bg-color);
+}
+
+.Product-right-image{
+    position: absolute;
+    width: 25rem;
+    bottom: 0;
+    right: 1%;
+}
+
+.Product-left-image{
+    position: absolute;
+    width: 30rem;
+    bottom: -0;
+    left: 0;
+    display: block;
+    z-index: 3;
+}
+
+.healthy-section{
+    background: var(--inner-bg-color); 
+    padding-top: 5;
+}
+
+.milky-image{
+   z-index: 3;
+}
+.milky-image img{
+    display: block;
+
+   
+
+}
+
+.healthy-section .content img{
+ width: 15rem;
+ display: block;
+ float: right;
+}
+
+.healthy-section  .content{
+    align-items: end;
+}
+
+.commitment{
+    text-align: center;
+    background-image: url("img/leaves.png");
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.commitment .container img{
+    width: 29rem;
+}
+
+.commitment .content{
+    max-width: 650px;
+    margin: auto;
+}
+
+footer{
+    background: var(--text-color);
+    text-align: center;
+    padding-block: 3rem;
+    margin-top: 3rem;
+}
